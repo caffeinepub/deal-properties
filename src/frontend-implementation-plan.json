@@ -1,0 +1,40 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Style AboutSection with maroon bold text and ocean background",
+  "requirements": [
+    {
+      "id": "REQ-22",
+      "summary": "Update AboutSection subtitle text to use bold font weight and maroon color",
+      "acceptanceCriteria": [
+        "The subtitle text displays with increased font weight (bold or extra bold)",
+        "The subtitle text color is maroon",
+        "The text remains readable and maintains proper contrast with the background"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/AboutSection.tsx",
+          "operation": "modify",
+          "description": "Update the subtitle text 'Helping first-time homebuyers, growing families, and seasoned investors find their perfect property with personalized service and local expertise' to apply font-bold or font-extrabold class and a maroon text color class (e.g., text-red-900 or a custom maroon color). Ensure the styling maintains readability against the ocean background being added in REQ-23."
+        }
+      ]
+    },
+    {
+      "id": "REQ-23",
+      "summary": "Change AboutSection background to display an ocean background image",
+      "acceptanceCriteria": [
+        "The AboutSection has an ocean-themed background image",
+        "The background image covers the section appropriately",
+        "Text content remains clearly visible and readable against the ocean background",
+        "The background enhances rather than overwhelms the section content"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/AboutSection.tsx",
+          "operation": "modify",
+          "description": "Add ocean background image to the AboutSection component using the generated image at frontend/public/assets/generated/ocean-bg.dim_1920x1080.png. Apply background styling with proper sizing (background-cover or background-contain), positioning, and ensure text content remains clearly visible. Consider adding a semi-transparent overlay if needed to maintain text readability against the ocean image."
+        }
+      ]
+    }
+  ]
+}

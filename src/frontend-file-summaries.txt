@@ -1,0 +1,15 @@
+{
+  "frontend/src/App.tsx": "Main application component that orchestrates the layout with Header, Hero, About, Values, Service Areas, Property Listings, Contact sections, and Footer in a single-page structure.",
+  "frontend/src/components/Header.tsx": "Sticky header component displaying the uploaded DEAL PROPERTIES DREAM HOMES circular logo with handshake icon and navigation menu with smooth scroll links to page sections.",
+  "frontend/src/components/HeroSection.tsx": "Hero section with background image overlay, company name, and significantly enhanced tagline and subtitle with larger text sizes (text-2xl to text-5xl), extrabold font weights, and improved contrast for maximum visibility, plus call-to-action buttons.",
+  "frontend/src/components/AboutSection.tsx": "About section with ocean background image, semi-transparent overlay for readability, maroon extrabold subtitle text highlighting service areas and customer groups, and three target customer cards with icons and descriptions.",
+  "frontend/src/components/ValuesSection.tsx": "Why Choose Us section showcasing the four core values (transparency, integrity, open communication, personalized service) in a grid layout.",
+  "frontend/src/components/ServiceAreasSection.tsx": "Service areas section prominently displaying all four coverage areas (NALASOPARA, VASAI, NAIGAON, VIRAR) as interactive badges.",
+  "frontend/src/components/ContactSection.tsx": "Contact section with prominent contact information cards (phone, email, office address) displayed alongside a contact form that opens the user's default email client with pre-filled information using mailto links.",
+  "frontend/src/components/Footer.tsx": "Footer component with four-column layout including company info, dedicated contact details section with clickable phone link (9867924200), email link, and office address (Shop No. 4, Manibhadra Avenue, Nallasopara West, Palghar 401203), service areas, quick links, copyright, and caffeine.ai attribution.",
+  "frontend/src/hooks/useQueries.ts": "React Query hook for fetching property listings from the backend with proper error handling and loading states.",
+  "frontend/src/index.css": "Global styles with OKLCH color system including warm earth tones, greens, and a new maroon color token for professional real estate aesthetic in both light and dark modes.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with custom color palette including warm earth tones, maroon color, Inter font family, custom border radius, and professional shadows.",
+  "frontend/src/main.tsx": "Application entry point with QueryClient, InternetIdentity, ThemeProvider, and Toaster providers wrapping the App component.",
+  "frontend/src/components/PropertyListingsSection.tsx": "Property listings section component that displays a responsive grid of property cards with images, details (title, location, type, carpet area, price), amenities badges, and view details buttons using the warm earth-toned design system."
+}

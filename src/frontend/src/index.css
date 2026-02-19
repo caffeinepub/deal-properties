@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.75rem;
+        /* Warm earth tones and greens for real estate */
+        --background: 0.98 0.005 85;
+        --foreground: 0.25 0.015 85;
+        --card: 1 0 0;
+        --card-foreground: 0.25 0.015 85;
+        --popover: 1 0 0;
+        --popover-foreground: 0.25 0.015 85;
+        /* Warm green primary */
+        --primary: 0.55 0.12 145;
+        --primary-foreground: 0.98 0.005 85;
+        /* Warm amber secondary */
+        --secondary: 0.92 0.02 85;
+        --secondary-foreground: 0.25 0.015 85;
+        --muted: 0.95 0.01 85;
+        --muted-foreground: 0.55 0.02 85;
+        --accent: 0.88 0.08 75;
+        --accent-foreground: 0.25 0.015 85;
+        --destructive: 0.577 0.245 27.325;
+        --destructive-foreground: 0.985 0 0;
+        --border: 0.88 0.015 85;
+        --input: 0.88 0.015 85;
+        --ring: 0.55 0.12 145;
+        /* Maroon color for special text */
+        --maroon: 0.35 0.15 15;
+        --maroon-foreground: 0.98 0.005 85;
+        --chart-1: 0.55 0.12 145;
+        --chart-2: 0.65 0.15 75;
+        --chart-3: 0.45 0.10 165;
+        --chart-4: 0.70 0.18 55;
+        --chart-5: 0.60 0.14 125;
+        --sidebar: 0.985 0 0;
+        --sidebar-foreground: 0.25 0.015 85;
+        --sidebar-primary: 0.55 0.12 145;
+        --sidebar-primary-foreground: 0.98 0.005 85;
+        --sidebar-accent: 0.92 0.02 85;
+        --sidebar-accent-foreground: 0.25 0.015 85;
+        --sidebar-border: 0.88 0.015 85;
+        --sidebar-ring: 0.55 0.12 145;
+    }
+
+    .dark {
+        --background: 0.18 0.015 85;
+        --foreground: 0.95 0.01 85;
+        --card: 0.22 0.018 85;
+        --card-foreground: 0.95 0.01 85;
+        --popover: 0.20 0.016 85;
+        --popover-foreground: 0.95 0.01 85;
+        /* Lighter green for dark mode */
+        --primary: 0.65 0.14 145;
+        --primary-foreground: 0.18 0.015 85;
+        --secondary: 0.28 0.02 85;
+        --secondary-foreground: 0.95 0.01 85;
+        --muted: 0.28 0.02 85;
+        --muted-foreground: 0.65 0.02 85;
+        --accent: 0.35 0.06 75;
+        --accent-foreground: 0.95 0.01 85;
+        --destructive: 0.60 0.22 27;
+        --destructive-foreground: 0.95 0.01 85;
+        --border: 0.30 0.02 85;
+        --input: 0.30 0.02 85;
+        --ring: 0.65 0.14 145;
+        /* Lighter maroon for dark mode */
+        --maroon: 0.50 0.18 15;
+        --maroon-foreground: 0.95 0.01 85;
+        --chart-1: 0.65 0.14 145;
+        --chart-2: 0.70 0.16 75;
+        --chart-3: 0.55 0.12 165;
+        --chart-4: 0.75 0.20 55;
+        --chart-5: 0.68 0.16 125;
+        --sidebar: 0.22 0.018 85;
+        --sidebar-foreground: 0.95 0.01 85;
+        --sidebar-primary: 0.65 0.14 145;
+        --sidebar-primary-foreground: 0.95 0.01 85;
+        --sidebar-accent: 0.28 0.02 85;
+        --sidebar-accent-foreground: 0.95 0.01 85;
+        --sidebar-border: 0.30 0.02 85;
+        --sidebar-ring: 0.65 0.14 145;
+    }
+
+    * {
+        @apply border-border;
+    }
+    body {
+        @apply bg-background text-foreground;
+        font-feature-settings: "rlig" 1, "calt" 1;
+    }
+}
+
+@layer utilities {
+    .text-balance {
+        text-wrap: balance;
+    }
+}

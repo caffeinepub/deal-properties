@@ -1,0 +1,272 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 15,
+  "summary": "Real estate website for DEAL PROPERTIES serving the NALASOPARA, VASAI, NAIGAON, VIRAR area, targeting first-time homebuyers, growing families, and seasoned investors with personalized service and local market expertise",
+  "architectural_notes": [
+    "Real estate website focused on local market expertise",
+    "Target audience: first-time homebuyers, growing families, and seasoned investors",
+    "Brand values: transparency, integrity, open communication",
+    "Property listings feature needed to display real estate properties on the website"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Ocean background image suitable for a professional real estate website section, showing calm blue water with gentle waves (ocean-bg.dim_1920x1080.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-hero-section-displaying-the-company-name-deal-properties-with-a-prominent-tagline-your-trusted-partner-for-real-estate-in-the-nalasopara-vasai-naigaon-virar-area",
+      "title": "Create a hero section displaying the company name 'DEAL PROPERTIES' with a prominent tagline 'Your trusted partner for real estate in the NALASOPARA, VASAI, NAIGAON, VIRAR area'",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-about-us-section-highlighting-the-company-s-dedication-to-helping-first-time-homebuyers-growing-families-and-seasoned-investors-navigate-the-local-market",
+      "title": "Create an 'About Us' section highlighting the company's dedication to helping first-time homebuyers, growing families, and seasoned investors navigate the local market",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-our-values-or-why-choose-us-section-showcasing-transparency-integrity-open-communication-and-personalized-service-as-core-company-values",
+      "title": "Create a 'Our Values' or 'Why Choose Us' section showcasing transparency, integrity, open communication, and personalized service as core company values",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-contact-section-with-a-call-to-action-for-a-free-consultation-including-a-contact-form-to-capture-visitor-inquiries",
+      "title": "Create a contact section with a call-to-action for a free consultation, including a contact form to capture visitor inquiries",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-service-coverage-areas-prominently-nalasopara-vasai-naigaon-and-virar",
+      "title": "Display service coverage areas prominently: NALASOPARA, VASAI, NAIGAON, and VIRAR",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-a-professional-trustworthy-real-estate-website-with-a-warm-welcoming-visual-theme-using-earth-tones-greens-or-warm-neutrals-that-convey-stability-and-growth-with-clean-typography-and-organized-layout-suitable-for-a-real-estate-business",
+      "title": "Design a professional, trustworthy real estate website with a warm, welcoming visual theme using earth tones, greens, or warm neutrals that convey stability and growth, with clean typography and organized layout suitable for a real estate business",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-render-generated-hero-background-image-and-company-logo-as-static-assets-in-frontend-public-assets-generated",
+      "title": "Render generated hero background image and company logo as static assets in frontend/public/assets/generated",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-contactsection-component-to-display-complete-contact-details-including-phone-number-email-address-and-physical-office-address-in-a-prominent-easily-accessible-format",
+      "title": "Update the ContactSection component to display complete contact details including phone number, email address, and physical office address in a prominent, easily accessible format",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-contact-details-to-the-footer-component-including-phone-number-email-and-office-address-for-easy-access-from-any-page-section",
+      "title": "Add contact details to the Footer component including phone number, email, and office address for easy access from any page section",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-the-existing-company-logo-in-the-header-component-with-the-uploaded-profile-photo-fb-img-1750339888934-jpg-showing-the-deal-properties-dream-homes-circular-logo-with-handshake-design",
+      "title": "Replace the existing company logo in the Header component with the uploaded profile photo (FB_IMG_1750339888934.jpg) showing the DEAL PROPERTIES DREAM HOMES circular logo with handshake design",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-contact-phone-number-to-9867924200-in-the-contactsection-component-replacing-the-existing-phone-number-display",
+      "title": "Update the contact phone number to 9867924200 in the ContactSection component, replacing the existing phone number display",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-office-address-to-shop-no-4-manibhadra-avenue-off-yashwant-gaurav-marg-near-sandeep-heights-nallasopara-west-palghar-401203-in-the-contactsection-component-replacing-the-existing-address-display",
+      "title": "Update the office address to 'Shop No. 4, Manibhadra Avenue, Off. Yashwant Gaurav Marg, Near Sandeep Heights, Nallasopara West, Palghar 401203' in the ContactSection component, replacing the existing address display",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-contact-phone-number-to-9867924200-in-the-footer-component-replacing-the-existing-phone-number",
+      "title": "Update the contact phone number to 9867924200 in the Footer component, replacing the existing phone number",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-office-address-to-shop-no-4-manibhadra-avenue-off-yashwant-gaurav-marg-near-sandeep-heights-nallasopara-west-palghar-401203-in-the-footer-component-replacing-the-existing-address",
+      "title": "Update the office address to 'Shop No. 4, Manibhadra Avenue, Off. Yashwant Gaurav Marg, Near Sandeep Heights, Nallasopara West, Palghar 401203' in the Footer component, replacing the existing address",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-enhance-the-visibility-of-the-herosection-component-by-increasing-the-tagline-your-trusted-partner-for-real-estate-in-the-nalasopara-vasai-naigaon-virar-area-text-size-adding-more-prominent-styling-such-as-increased-font-weight-better-contrast-or-background-emphasis-and-ensuring-it-stands-out-as-a-primary-focal-point-on-the-page",
+      "title": "Enhance the visibility of the HeroSection component by increasing the tagline 'Your trusted partner for real estate in the NALASOPARA, VASAI, NAIGAON, VIRAR area' text size, adding more prominent styling (such as increased font weight, better contrast, or background emphasis), and ensuring it stands out as a primary focal point on the page",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-enhance-the-visibility-of-the-aboutsection-component-subtitle-text-helping-first-time-homebuyers-growing-families-and-seasoned-investors-find-their-perfect-property-with-personalized-service-and-local-expertise-by-increasing-its-prominence-through-larger-text-size-improved-typography-better-spacing-or-visual-emphasis-to-make-it-more-noticeable-to-visitors",
+      "title": "Enhance the visibility of the AboutSection component subtitle text 'Helping first-time homebuyers, growing families, and seasoned investors find their perfect property with personalized service and local expertise' by increasing its prominence through larger text size, improved typography, better spacing, or visual emphasis to make it more noticeable to visitors",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-propertylistingssection-component-that-displays-available-properties-in-a-responsive-grid-layout-with-property-cards-showing-title-location-property-type-carpet-area-price-key-amenities-and-a-view-details-button",
+      "title": "Create a PropertyListingsSection component that displays available properties in a responsive grid layout with property cards showing: title, location, property type, carpet area, price, key amenities, and a 'View Details' button",
+      "reqIds": [
+        "REQ-18"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-the-propertylistingssection-component-to-app-tsx-positioning-it-between-the-serviceareassection-and-contactsection-components",
+      "title": "Add the PropertyListingsSection component to App.tsx, positioning it between the ServiceAreasSection and ContactSection components",
+      "reqIds": [
+        "REQ-19"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-react-query-hooks-in-usequeries-ts-for-fetching-all-property-listings-and-adding-new-properties-following-the-existing-pattern-used-for-contact-messages",
+      "title": "Create React Query hooks in useQueries.ts for fetching all property listings and adding new properties, following the existing pattern used for contact messages",
+      "reqIds": [
+        "REQ-20"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-aboutsection-component-subtitle-text-helping-first-time-homebuyers-growing-families-and-seasoned-investors-find-their-perfect-property-with-personalized-service-and-local-expertise-to-use-a-bolder-font-weight-font-bold-or-font-extrabold-and-maroon-text-color",
+      "title": "Update the AboutSection component subtitle text 'Helping first-time homebuyers, growing families, and seasoned investors find their perfect property with personalized service and local expertise' to use a bolder font weight (font-bold or font-extrabold) and maroon text color",
+      "reqIds": [
+        "REQ-22"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-change-the-background-of-the-aboutsection-component-to-display-an-ocean-background-image",
+      "title": "Change the background of the AboutSection component to display an ocean background image",
+      "reqIds": [
+        "REQ-23"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Company introduction and value proposition section",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Contact form or consultation request feature",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Display service areas (NALASOPARA, VASAI, NAIGAON, VIRAR)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Add contact details to the website",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Change profile photo on the website",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Update contact phone number to 9867924200",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Update office address to Shop No. 4, Manibhadra Avenue, Off. Yashwant Gaurav Marg, Near Sandeep Heights, Nallasopara West, Palghar 401203",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Make the tagline and company introduction section more visible/prominent on the website",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Add property listing from external URL (Virar 1BHK/2BHK with large carpet size)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Create a backend data model and storage system in the main actor to store property listings with fields including: property title, location (area), property type (1BHK/2BHK), carpet area size, price, description, amenities list, images array, and contact information",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-14",
+      "summary": "Seed the backend with initial property data based on the Virar property information: a large carpet size 1BHK/2BHK property in Virar area, including relevant details such as location, size specifications, and amenities",
+      "reqIds": [
+        "REQ-21"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-15",
+      "summary": "Make the tagline and subtitle text thicker (bolder font weight) and maroon in color",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-16",
+      "summary": "Change the background of the hero/tagline section to an ocean background image",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "DEAL PROPERTIES",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
